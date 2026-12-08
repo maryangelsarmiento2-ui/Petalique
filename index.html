@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom &amp; Blossom | Fresh Flowers</title>
+  <style>
+    :root { --pink:#f6dce2; --rose:#b85c72; --cream:#fffaf5; --green:#657b61; --ink:#46383b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Georgia, 'Times New Roman', serif; color:var(--ink); background:var(--cream); line-height:1.6; }
+    header { padding:18px 7%; display:flex; justify-content:space-between; align-items:center; gap:16px; background:#fff; }
+    .brand { font-size:1.45rem; font-weight:bold; color:var(--rose); }
+    nav a { color:var(--green); text-decoration:none; margin-left:18px; }
+    .hero { min-height:390px; padding:70px 8%; display:flex; align-items:center; background:linear-gradient(90deg,rgba(255,250,245,.96),rgba(255,250,245,.55)),url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1800&q=85') center/cover; }
+    .hero-content { max-width:560px; }
+    h1 { font-size:clamp(2.4rem,6vw,4.4rem); line-height:1.08; margin:0 0 18px; color:#754653; }
+    .hero p { font-size:1.15rem; }
+    .button { display:inline-block; margin-top:12px; padding:11px 22px; background:var(--rose); color:white; text-decoration:none; border-radius:24px; }
+    section { padding:55px 7%; }
+    .section-title { text-align:center; color:var(--green); font-size:2rem; margin:0 0 10px; }
+    .intro { text-align:center; max-width:650px; margin:0 auto 30px; }
+    .flowers { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:24px; max-width:1100px; margin:auto; }
+    .card { background:#fff; border-radius:15px; overflow:hidden; box-shadow:0 5px 20px rgba(80,50,55,.08); }
+    .card img { display:block; width:100%; height:245px; object-fit:cover; }
+    .card-content { padding:18px; }
+    .card h3 { margin:0 0 6px; color:#875363; font-size:1.35rem; }
+    .price { font-weight:bold; font-size:1.2rem; color:var(--green); margin:10px 0 3px; }
+    .rating { color:#b47a35; letter-spacing:2px; }
+    .contact { background:var(--pink); text-align:center; }
+    .contact p { margin:7px 0; }
+    footer { padding:22px 7%; text-align:center; background:#52664f; color:white; font-size:.95rem; }
+    @media(max-width:600px) { header { flex-direction:column; } nav a { margin:0 8px; } .hero { padding:55px 7%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Bloom &amp; Blossom</div>
+    <nav><a href="#flowers">Our Flowers</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Flowers for every beautiful moment</h1>
+        <p>Thoughtful blooms, lovingly arranged to brighten someone's day.</p>
+        <a class="button" href="#flowers">Explore our flowers</a>
+      </div>
+    </section>
+
+    <section id="flowers">
+      <h2 class="section-title">Our Flower Collection</h2>
+      <p class="intro">A little beauty for every occasion. Browse our sample arrangements below.</p>
+      <div class="flowers">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=85" alt="Soft pink and white flower bouquet">
+          <div class="card-content">
+            <h3>Sweet Blossoms</h3>
+            <p>A gentle mix of fresh seasonal blooms in soft, lovely colors.</p>
+            <p class="price">₱350</p>
+            <div class="rating" aria-label="Rated 4.9 out of 5">★★★★★ <span>4.9/5</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=900&q=85" alt="Colorful mixed flower bouquet">
+          <div class="card-content">
+            <h3>Colorful Moments</h3>
+            <p>A cheerful arrangement filled with bright, happy colors.</p>
+            <p class="price">₱500</p>
+            <div class="rating" aria-label="Rated 4.8 out of 5">★★★★★ <span>4.8/5</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=900&q=85" alt="Classic red roses bouquet">
+          <div class="card-content">
+            <h3>Classic Romance</h3>
+            <p>A timeless rose arrangement for meaningful occasions.</p>
+            <p class="price">₱650</p>
+            <div class="rating" aria-label="Rated 5 out of 5">★★★★★ <span>5.0/5</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="section-title">Get in Touch</h2>
+      <p><strong>Bloom &amp; Blossom</strong></p>
+      <p>Barangay Calindagan, Dumaguete City, Philippines</p>
+      <p>Phone: 09759840340</p>
+      <p>Email: maryangelsarmiento2@gmail.com</p>
+    </section>
+  </main>
+
+  <footer>School project only — not for real transactions.</footer>
+</body>
+</html>
